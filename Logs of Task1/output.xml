@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.0 on win32)" generated="2026-03-28T14:16:15.544902" rpa="false" schemaversion="5">
+<suite id="s1" name="Task1" source="C:\Users\Pranjal Ameta\OneDrive\Desktop\Selenium&amp;Robot\Assessment\Assessment week3_28-03-2026\Task1.robot">
+<test id="s1-t1" name="Handling myntra" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:16:15.916702" level="INFO">Opening browser 'chrome' to base url 'https://www.myntra.com/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T14:16:15.916702" elapsed="5.174030"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-28T14:16:21.090732" elapsed="0.080003"/>
+</kw>
+<kw name="Mouse Over" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:16:21.172735" level="INFO">Simulating Mouse Over on element 'xpath=(//a[text()='Women'])[1]'.</msg>
+<arg>xpath=(//a[text()='Women'])[1]</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:16:21.171736" elapsed="0.368021"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:16:21.540749" level="INFO">Clicking element 'xpath=(//a[text()='Lehenga Cholis'])[1]'.</msg>
+<arg>xpath=(//a[text()='Lehenga Cholis'])[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:16:21.539757" elapsed="3.440802"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:16:26.985845" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:16:24.981558" elapsed="2.004287"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//input[@value='Blue']/following-sibling::div</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-28T14:16:26.987796" elapsed="0.305324"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:16:27.294120" level="INFO">Clicking element '//input[@value='Blue']/following-sibling::div'.</msg>
+<arg>//input[@value='Blue']/following-sibling::div</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:16:27.293120" elapsed="0.184123"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:16:29.485288" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:16:27.478243" elapsed="2.008047"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:16:29.533781" level="INFO">${name} = FELIZ THE DESIGNER STUDIO</msg>
+<var>${name}</var>
+<arg>//li[@id='32178529']/descendant::h3</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:16:29.487289" elapsed="0.046492"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-28T14:16:29.534777" elapsed="0.001020"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:16:31.543378" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:16:29.535797" elapsed="2.007581"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T14:16:31.544380" elapsed="2.241292"/>
+</kw>
+<status status="PASS" start="2026-03-28T14:16:15.914703" elapsed="17.871987"/>
+</test>
+<status status="PASS" start="2026-03-28T14:16:15.547885" elapsed="18.240820"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task1" id="s1" pass="1" fail="0" skip="0">Task1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
